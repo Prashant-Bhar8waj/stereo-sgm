@@ -1,0 +1,110 @@
+[
+ {
+  "scene": "Adirondack",
+  "method": "cost only (no aggregation)",
+  "seconds": null,
+  "density": 1.0,
+  "mae": 6.993425369262695,
+  "bad1": 0.4630679661869836,
+  "bad2": 0.39436243572912477
+ },
+ {
+  "scene": "Adirondack",
+  "method": "ours (NumPy SGM)",
+  "seconds": 0.8152217911556363,
+  "density": 0.8527019771112754,
+  "mae": 1.047433853149414,
+  "bad1": 0.08186955203017236,
+  "bad2": 0.049590536851683346
+ },
+ {
+  "scene": "Adirondack",
+  "method": "OpenCV SGBM",
+  "seconds": 0.06809937511570752,
+  "density": 0.8108545742309282,
+  "mae": 1.172602653503418,
+  "bad1": 0.09779918041312172,
+  "bad2": 0.06412123229255508
+ },
+ {
+  "scene": "Playtable",
+  "method": "cost only (no aggregation)",
+  "seconds": null,
+  "density": 1.0,
+  "mae": 8.715513229370117,
+  "bad1": 0.5690917200125931,
+  "bad2": 0.5168302025396159
+ },
+ {
+  "scene": "Playtable",
+  "method": "ours (NumPy SGM)",
+  "seconds": 0.6820076250005513,
+  "density": 0.8329080963374961,
+  "mae": 1.5250720977783203,
+  "bad1": 0.13556345653346563,
+  "bad2": 0.09391007847167263
+ },
+ {
+  "scene": "Playtable",
+  "method": "OpenCV SGBM",
+  "seconds": 0.04341912502422929,
+  "density": 0.8185276524294259,
+  "mae": 1.133420467376709,
+  "bad1": 0.15122680214109427,
+  "bad2": 0.10447049584922594
+ },
+ {
+  "scene": "Recycle",
+  "method": "cost only (no aggregation)",
+  "seconds": null,
+  "density": 1.0,
+  "mae": 7.031381607055664,
+  "bad1": 0.5044206607724523,
+  "bad2": 0.43123301313305257
+ },
+ {
+  "scene": "Recycle",
+  "method": "ours (NumPy SGM)",
+  "seconds": 0.6867553750053048,
+  "density": 0.8598459363412994,
+  "mae": 1.0945156812667847,
+  "bad1": 0.1138480417502568,
+  "bad2": 0.06581732194439274
+ },
+ {
+  "scene": "Recycle",
+  "method": "OpenCV SGBM",
+  "seconds": 0.04702341603115201,
+  "density": 0.8275660727993764,
+  "mae": 0.7883048057556152,
+  "bad1": 0.10301022509535662,
+  "bad2": 0.05951685976756263
+ },
+ {
+  "scene": "Storage",
+  "method": "cost only (no aggregation)",
+  "seconds": null,
+  "density": 1.0,
+  "mae": 20.505939483642578,
+  "bad1": 0.5985260013611958,
+  "bad2": 0.5483476594993825
+ },
+ {
+  "scene": "Storage",
+  "method": "ours (NumPy SGM)",
+  "seconds": 2.0246098327916116,
+  "density": 0.7799179501399007,
+  "mae": 2.2394936084747314,
+  "bad1": 0.11282275039289595,
+  "bad2": 0.08510793023622239
+ },
+ {
+  "scene": "Storage",
+  "method": "OpenCV SGBM",
+  "seconds": 0.08473683288320899,
+  "density": 0.6473242418895415,
+  "mae": 1.668627381324768,
+  "bad1": 0.09295658099688474,
+  "bad2": 0.06922215732087228
+ }
+]
