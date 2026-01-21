@@ -1,0 +1,36 @@
+{
+ "pose_patch_to_camera_mm": [
+  [
+   -0.933,
+   0.152,
+   0.325,
+   -153.964
+  ],
+  [
+   0.003,
+   0.909,
+   -0.417,
+   166.871
+  ],
+  [
+   -0.359,
+   -0.388,
+   -0.849,
+   1422.608
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "size_mm": [
+  152.4,
+  111.4
+ ],
+ "plane_rms_mm": 1.85,
+ "centre_error_vs_ground_truth_mm": 1.24,
+ "normal_error_vs_ground_truth_deg": 0.74,
+ "depth_change_per_quarter_pixel_mm": 3.18
+}
