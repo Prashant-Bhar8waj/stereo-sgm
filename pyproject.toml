@@ -1,0 +1,16 @@
+[project]
+name = "stereo-pick"
+version = "0.1.0"
+description = "Stereo depth from scratch: semi-global matching, point clouds and a pick pose"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0", "opencv-python-headless", "scipy", "matplotlib", "imageio"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
