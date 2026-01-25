@@ -1,0 +1,16 @@
+{
+ "pairs_used": 13,
+ "rms_left_px": 0.408,
+ "rms_right_px": 0.458,
+ "rms_stereo_px": 0.447,
+ "focal_left_px": [
+  536.1,
+  536.0
+ ],
+ "baseline_in_board_squares": 3.345,
+ "rotation_between_cameras_deg": 0.31,
+ "row_error_after_rectification_px": {
+  "mean": 0.141,
+  "max": 3.625
+ }
+}
