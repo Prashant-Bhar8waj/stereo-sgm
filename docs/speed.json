@@ -1,0 +1,54 @@
+[
+ {
+  "scene": "Adirondack",
+  "size": "720 x 497",
+  "disparities": 70,
+  "aggregation_numpy_s": 0.459,
+  "aggregation_cpp_s": 0.199,
+  "pipeline_numpy_s": 0.697,
+  "pipeline_cpp_s": 0.457,
+  "opencv_s": 0.048,
+  "max_abs_difference": 0.0,
+  "bad1_numpy": 0.0819,
+  "bad1_cpp": 0.0819
+ },
+ {
+  "scene": "Playtable",
+  "size": "681 x 462",
+  "disparities": 73,
+  "aggregation_numpy_s": 0.405,
+  "aggregation_cpp_s": 0.193,
+  "pipeline_numpy_s": 0.632,
+  "pipeline_cpp_s": 0.416,
+  "opencv_s": 0.042,
+  "max_abs_difference": 0.0,
+  "bad1_numpy": 0.1356,
+  "bad1_cpp": 0.1356
+ },
+ {
+  "scene": "Recycle",
+  "size": "716 x 481",
+  "disparities": 65,
+  "aggregation_numpy_s": 0.421,
+  "aggregation_cpp_s": 0.18,
+  "pipeline_numpy_s": 0.624,
+  "pipeline_cpp_s": 0.395,
+  "opencv_s": 0.046,
+  "max_abs_difference": 0.0,
+  "bad1_numpy": 0.1138,
+  "bad1_cpp": 0.1138
+ },
+ {
+  "scene": "Storage",
+  "size": "693 x 495",
+  "disparities": 163,
+  "aggregation_numpy_s": 0.867,
+  "aggregation_cpp_s": 0.481,
+  "pipeline_numpy_s": 1.522,
+  "pipeline_cpp_s": 1.13,
+  "opencv_s": 0.077,
+  "max_abs_difference": 0.0,
+  "bad1_numpy": 0.1128,
+  "bad1_cpp": 0.1128
+ }
+]

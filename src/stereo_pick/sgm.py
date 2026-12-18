@@ -28,6 +28,7 @@ class SGMParams:
     p1: float = 8.0         # penalty for a disparity change of 1 pixel between neighbours
     p2: float = 96.0        # penalty for any larger change
     lr_tol: float = 1.0     # left-right check: allowed disagreement in pixels
+    backend: str = "numpy"  # "numpy" or "cpp" (needs cpp/build.sh) for the path aggregation
     median: int = 3         # median filter size, 0 to switch off
     paths: tuple = tuple(PATHS_8)
 
@@ -170,7 +171,11 @@ def sgm(left_bgr: np.ndarray, right_bgr: np.ndarray, params: SGMParams = SGMPara
     gr = cv2.cvtColor(right_bgr, cv2.COLOR_BGR2GRAY)
     cost = cost_volume(census_transform(gl, params.census), census_transform(gr, params.census),
                        params.max_disp)
-    agg = aggregate(cost, params.p1, params.p2, params.paths)
+    if params.backend == "cpp":
+        from . import sgm_cpp
+        agg = sgm_cpp.aggregate(cost, params.p1, params.p2, params.paths)
+    else:
+        agg = aggregate(cost, params.p1, params.p2, params.paths)
     disp_l = winner_take_all(agg)
     disp_r = winner_take_all(right_volume(agg))
     disp = left_right_check(disp_l, disp_r, params.lr_tol)
