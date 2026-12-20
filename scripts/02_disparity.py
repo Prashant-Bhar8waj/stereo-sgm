@@ -11,6 +11,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from stereo_pick import sgm, viz
 from stereo_pick.io import load_scene
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import notes_style  # noqa: E402  (the look of my study notes)
+
+notes_style.use()
+
+
 ROOT = Path(__file__).resolve().parents[1]
 
 

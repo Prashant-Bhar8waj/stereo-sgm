@@ -13,6 +13,12 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from stereo_pick import calib, sgm
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import notes_style  # noqa: E402  (the look of my study notes)
+
+notes_style.use()
+
+
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / "data/calib"
 
